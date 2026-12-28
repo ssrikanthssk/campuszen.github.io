@@ -1,0 +1,277 @@
+<!-- ==================================
+     CAMPUSZEN TESTIMONIAL SECTION
+================================== -->
+
+<section class="cz-reviews" id="testimonials">
+
+  <div class="cz-review-heading">
+    <span class="cz-eyebrow">STUDENT STORIES</span>
+    <h2>Voices of <span>Success</span></h2>
+    <p>Discover how CampusZen is helping learners build skills and achieve their career goals.</p>
+  </div>
+
+  <!-- CARDS: add data-photo="path.jpg" to show a student photo -->
+  <div class="cz-stage" id="czStage">
+
+    <article class="cz-card" data-photo="">
+      <div class="cz-side"><span class="cz-quote">“</span></div>
+      <div class="cz-main">
+        <div class="cz-user">
+          <div class="cz-avatar">A</div>
+          <div><h3>Arun Kumar</h3><span>Full Stack Development</span></div>
+        </div>
+        <div class="cz-rating"><span>★★★★★</span></div>
+        <p>The Full Stack Development course helped me understand real-world web development. The practical projects improved my coding skills and confidence.</p>
+      </div>
+    </article>
+
+    <article class="cz-card" data-photo="">
+      <div class="cz-side"><span class="cz-quote">“</span></div>
+      <div class="cz-main">
+        <div class="cz-user">
+          <div class="cz-avatar">D</div>
+          <div><h3>Divya Lakshmi</h3><span>Data Analytics</span></div>
+        </div>
+        <div class="cz-rating"><span>★★★★★</span></div>
+        <p>The mentors explained every concept clearly. I gained confidence in programming and learned how to work on real-world projects.</p>
+      </div>
+    </article>
+
+    <article class="cz-card" data-photo="">
+      <div class="cz-side"><span class="cz-quote">“</span></div>
+      <div class="cz-main">
+        <div class="cz-user">
+          <div class="cz-avatar">P</div>
+          <div><h3>Praveen Raj</h3><span>Python Development</span></div>
+        </div>
+        <div class="cz-rating"><span>★★★★★</span></div>
+        <p>The training experience was very useful. Practical sessions and placement preparation helped me improve my technical knowledge.</p>
+      </div>
+    </article>
+
+    <article class="cz-card" data-photo="">
+      <div class="cz-side"><span class="cz-quote">“</span></div>
+      <div class="cz-main">
+        <div class="cz-user">
+          <div class="cz-avatar">K</div>
+          <div><h3>Keerthana S</h3><span>UI/UX Design</span></div>
+        </div>
+        <div class="cz-rating"><span>★★★★★</span></div>
+        <p>I learned UI/UX design fundamentals and gained experience creating professional designs and prototypes using modern design tools.</p>
+      </div>
+    </article>
+
+    <article class="cz-card" data-photo="">
+      <div class="cz-side"><span class="cz-quote">“</span></div>
+      <div class="cz-main">
+        <div class="cz-user">
+          <div class="cz-avatar">M</div>
+          <div><h3>Mohammed Farhan</h3><span>Software Development</span></div>
+        </div>
+        <div class="cz-rating"><span>★★★★★</span></div>
+        <p>The course structure was easy to understand. I learned new technologies and developed practical skills through hands-on training.</p>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="cz-nav">
+    <button type="button" id="czPrev" aria-label="Previous">&#8592;</button>
+    <button type="button" id="czNext" aria-label="Next">&#8594;</button>
+  </div>
+
+</section>
+
+
+<style>
+.cz-reviews {
+  width: 100%;
+  padding: 90px 0;
+  overflow: hidden;
+  background: #0a0a0a;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  text-align: center;
+}
+.cz-reviews * { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* HEADING */
+.cz-review-heading { max-width: 620px; margin: 0 auto 45px; padding: 0 22px; }
+.cz-reviews .cz-eyebrow {
+  display: inline-block;
+  padding: 7px 16px;
+  border: 1px solid #3a3533;
+  border-radius: 30px;
+  font-size: 12px;
+  color: #cfc9c5;
+}
+.cz-reviews h2 {
+  margin: 20px 0 14px;
+  font-size: clamp(32px, 4.5vw, 50px);
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  color: #fff;
+}
+.cz-reviews h2 span { color: #fe8007; }
+.cz-review-heading p { font-size: 15px; line-height: 1.7; color: #9d9794; }
+
+.cz-avatar { width: 100%; height: 100%; }
+
+.cz-avatar {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffa347, #fe8007);
+  color: #171514;
+  font-weight: 700;
+  font-size: 17px;
+}
+.cz-avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+
+/* CARDS */
+.cz-stage { display: grid; justify-items: center; touch-action: pan-y; }
+.cz-card {
+  grid-area: 1 / 1;
+  width: min(580px, 86%);
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 24px;
+  padding: 24px;
+  text-align: left;
+  border: 1px solid #2e2a28;
+  border-radius: 16px;
+  background: #211e1d;
+  transform: translateX(calc(var(--d, 0) * (100% + 24px))) scale(.94);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform .5s ease, opacity .5s ease, border-color .5s;
+}
+.cz-card.side { opacity: .35; pointer-events: auto; cursor: pointer; }
+.cz-card.active {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+  z-index: 2;
+  border-color: #fe8007;
+  box-shadow: 0 0 40px rgba(254, 128, 7, .12);
+}
+.cz-quote { font-family: Georgia, serif; font-size: 72px; line-height: 1; color: #fe8007; }
+
+.cz-user { display: flex; align-items: center; gap: 12px; }
+.cz-user h3 { font-size: 14px; font-weight: 600; color: #fff; }
+.cz-user span { font-size: 12px; color: #8f8986; }
+.cz-rating { margin: 22px 0 10px; font-size: 13px; }
+.cz-rating span { color: #fe8007; font-size: 16px; letter-spacing: 2px; margin-right: 4px; }
+.cz-main p { font-size: 14px; line-height: 1.7; color: #e4e0de; }
+
+/* ARROWS */
+.cz-nav { display: flex; justify-content: center; gap: 10px; margin-top: 32px; }
+.cz-nav button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #3a3533;
+  border-radius: 10px;
+  background: #211e1d;
+  color: #fff;
+  font-size: 17px;
+  cursor: pointer;
+  transition: .3s;
+}
+.cz-nav button:hover { background: #fe8007; border-color: #fe8007; color: #171514; }
+.cz-reviews button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .cz-reviews { padding: 65px 0; }
+  .cz-card { grid-template-columns: 1fr; gap: 18px; padding: 20px; }
+  .cz-quote { font-size: 56px; line-height: .8; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cz-card { transition: none; }
+}
+</style>
+
+<script>
+(function () {
+  const stage = document.getElementById("czStage");
+  if (!stage) return;
+
+  const cards = Array.from(stage.children);
+  const total = cards.length;
+  let current = 0;
+
+  cards.forEach(function (card, i) {
+    const avatar = card.querySelector(".cz-avatar");
+    const name = card.querySelector("h3").textContent;
+
+    if (card.dataset.photo) {
+      const img = new Image();
+      img.src = card.dataset.photo;
+      img.alt = name;
+      avatar.replaceChildren(img);
+    }
+    card.addEventListener("click", function () { show(i); });
+  });
+
+  function show(index) {
+    current = (index + total) % total;
+
+    cards.forEach(function (card, i) {
+      let d = (i - current + total) % total;
+      if (d > total / 2) d -= total;
+
+      card.style.setProperty("--d", d);
+      card.classList.toggle("active", d === 0);
+      card.classList.toggle("side", Math.abs(d) === 1);
+      card.setAttribute("aria-hidden", d !== 0);
+    });
+  }
+
+  document.getElementById("czPrev").addEventListener("click", function () { show(current - 1); });
+  document.getElementById("czNext").addEventListener("click", function () { show(current + 1); });
+
+  let startX = null;
+  stage.addEventListener("pointerdown", function (e) { startX = e.clientX; });
+  stage.addEventListener("pointerup", function (e) {
+    if (startX !== null && Math.abs(e.clientX - startX) > 50) {
+      show(current + (e.clientX < startX ? 1 : -1));
+    }
+    startX = null;
+  });
+
+  /* AUTO SCROLL: pauses on hover, keyboard focus and hidden tab */
+  const section = stage.closest(".cz-reviews");
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let timer = null;
+  let paused = false;
+
+  function play() {
+    clearInterval(timer);
+    if (reduced || paused) return;
+    timer = setInterval(function () {
+      if (!document.hidden) show(current + 1);
+    }, 3500);
+  }
+
+  function pause(state) { paused = state; play(); }
+
+  section.addEventListener("mouseenter", function () { pause(true); });
+  section.addEventListener("mouseleave", function () { pause(false); });
+  section.addEventListener("focusin", function (e) {
+    if (e.target.matches(":focus-visible")) pause(true);
+  });
+  section.addEventListener("focusout", function () { pause(false); });
+  section.addEventListener("click", play);
+  section.addEventListener("pointerup", play);
+
+  show(0);
+  play();
+})();
+</script>
+
+<!-- END TESTIMONIAL SECTION -->
